@@ -118,34 +118,78 @@ container{
     margin: auto;
 }
 
-
-.images{
-    margin: 100px 0 150px 0;
-    padding: 0;
-    width: 100%;
-    display: grid;
-    grid-auto-flow: column;
+.cover{
+    display: flex;
     justify-content: center;
-
+    margin: 0 0 40px 0;
+    width: 100vw;
+    flex-direction: column;
+    justify-self: center; 
 }
 
-.images2{
-    padding: 100px 2vh 150px 2vh;
-    /* display: table;
-    table-layout : auto;
-    border-collapse: separate; */
+.images{
+    margin: 0px 0 100px 0;
+    width: 57vw;
     display: flex;
     flex-direction: column;
     justify-self: center;
-    gap: 80px;
+
+}
+
+.video{
+    aspect-ratio: 16 / 9;
+    display: flex;
+    justify-content: center;
+    margin: 0 0 40px 0;
+    flex-direction: column;
+    justify-self: center;
+}
+
+.images2{
+    display: flex;
+    justify-content: center;
+    margin: 0 0 40px 0;
+    flex-direction: column;
+    justify-self: center;
+}
+
+.images3{
+    display: grid;
+    justify-content: center;
+    margin: 0 0 40px 0;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    flex-direction: column;
+    justify-self: center;
+    gap: 0px 40px;
+}
+
+.images4{
+    display: flex;
+    justify-content: center;
+    margin: 0 200px 40px 200px;
+    flex-direction: column;
+    justify-self: center;
+    
+}
+
+.images5{
+    display: grid;
+    justify-content: center;
+    margin: 0 0 40px 0;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    flex-direction: column;
+    justify-self: center;
+    gap: 0px 40px;
 }
 
 
+
 ._img1{
-    max-height: 67vh;
-    margin: 10px;
-    place-self: center;
-    position: flex; 
+    display: block;
+    width: 100%;
+    height: 100%;
     animation: opacite 0.4s ease-in-out;
   
 }
@@ -160,7 +204,7 @@ container{
 }
 
 ._img2{
-    height: 45vh;
+    width: 45vh;
     margin: 0;
     place-self: center;
 }
@@ -174,34 +218,48 @@ container{
 .is-visible{
     opacity:1;
     visibility:visible;
-    transition:opacity 0.5s ease;
+    transition:opacite 0.5s ease;
 }
 
 
 footer{
-    width: 100vw;
     height: auto;
     margin-bottom:0vh;
     bottom: 2vh;
     place-self: bottom;
-    display: grid;
-    grid-row: span 2;
-    flex-direction: row;
+    display: flex;
+    flex-direction: column;
     position: fixed;
-    /* mix-blend-mode: difference; */
-
 }
 
 .infos{
     width: 100vw;
+    visibility: visible;
 }
 
-.lemontagnard2_infos{
+.infos2{
     display: flex;
-    max-width: 50vw;
+    align-self: center;
+}
+
+
+button{
+    background-color: #2089e5;
+    padding: 7px 10px 7px 10px;
+    border-style: none;
+    display: flex;
     place-self: center;
-    margin-left: auto;
-    margin-right: auto;
+    color: white;
+    font-size: 15px;
+	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-weight: lighter;
+    animation: couleur 0.4s;
+}
+button:hover{
+    background-color: #c6d6f7;
+    color: black;
+    animation: couleur 0.4s;
+    
 }
 
 .lemontagnard_infos{
@@ -214,7 +272,7 @@ footer{
     margin-bottom: auto;
     margin-top: auto;
     display: flex;
-    align-self: middle;
+    align-self: center;
 }
 
 p{
