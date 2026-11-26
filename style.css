@@ -374,3 +374,13 @@ footer a{
 footer a:hover{
     color: #2089e5;
 }
+
+footer p{
+    margin: 0;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-weight: lighter;
+    animation: opacite 0.75s ease-in-out;
+}

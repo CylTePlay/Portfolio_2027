@@ -75,7 +75,6 @@ body{
     flex-direction: column;
     margin: 0px;
     place-items: center;
-    overflow: hidden;
 }
     
 section a{
@@ -138,6 +137,7 @@ container{
     display: flex;
     flex-direction: column;
     justify-self: center;
+    position: fixed;
     gap: 80px;
 }
 
@@ -148,6 +148,7 @@ container{
     place-self: center;
     position: flex; 
     animation: opacite 0.4s ease-in-out;
+    overflow: hidden;
   
 }
 
@@ -180,21 +181,21 @@ container{
 
 
 footer{
-    width: 100vw;
     height: auto;
     margin-bottom:0vh;
+    top: 75vh;
     bottom: 2vh;
     place-self: bottom;
     display: grid;
-    grid-row: span 2;
+    grid-template-columns: 1fr 1.5fr;
     flex-direction: row;
-    position: fixed;
-    /* mix-blend-mode: difference; */
-
+    align-self: right;
+    position: absolute;
 }
 
 .infos{
-    width: 100vw;
+    /* width: 100vw; */
+    visibility: visible;
 }
 
 .lemontagnard2_infos{
@@ -210,12 +211,9 @@ footer{
     border-color: #2089e5;
     border-width: 2.5px;
     border-style: solid;
-    margin-left: 5vw;
-    margin-right: 5vw;
-    margin-bottom: auto;
-    margin-top: auto;
+    margin: auto 2vw;
     display: flex;
-    align-self: middle;
+    align-self: center;
 }
 
 p{
