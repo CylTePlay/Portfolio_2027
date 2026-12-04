@@ -1,7 +1,7 @@
 header{
     width: 100vw;
     height: 50px;
-    margin: 0;
+    margin:0vh;
     padding:2vh;
     align-self: left;
     display: grid;
@@ -62,7 +62,7 @@ header nav a:hover{
 
 @font-face {
   font-family: "Redaction 50"; /* set name */
-  src: url(./assets/fonts/REDACTION50-BOLD.OTF); /* url of the font */
+  src: url(./assets/fonts/REDACTION50-REGULAR.OTF); /* url of the font */
 }
 
 @font-face {
@@ -79,7 +79,6 @@ header nav a:hover{
 h3{
 	color: #2089e5;
 	font-family: "Redaction 50", Helvetica, sans-serif;
-	font-weight: lighter;
     text-align: left;
     padding-left: 5vh;
     padding-right: 5vh;

@@ -62,7 +62,7 @@ header nav a:hover{
 
 @font-face {
   font-family: "Redaction 50"; /* set name */
-  src: url(./assets/fonts/REDACTION50-BOLD.OTF); /* url of the font */
+  src: url(./assets/fonts/REDACTION50-REGULAR.OTF); /* url of the font */
 }
 
 @font-face {
