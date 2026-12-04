@@ -62,17 +62,17 @@ header nav a:hover{
 
 @font-face {
   font-family: Redaction 50; /* set name */
-  src: url(https://github.com/CylTePlay/Portfolio_2027/blob/main/assets/fonts/REDACTION50-BOLD.OTF); /* url of the font */
+  src: url(https://github.com/CylTePlay/Portfolio_2027/raw/refs/heads/main/assets/fonts/REDACTION50-BOLD.OTF); /* url of the font */
 }
 
 @font-face {
   font-family: Redaction 70; /* set name */
-  src: url(https://github.com/CylTePlay/Portfolio_2027/blob/main/assets/fonts/REDACTION50-REGULAR.OTF); /* url of the font */
+  src: url(https://github.com/CylTePlay/Portfolio_2027/raw/refs/heads/main/assets/fonts/REDACTION70-REGULAR.OTF); /* url of the font */
 }
 
 @font-face {
   font-family: Redaction 10; /* set name */
-  src: url(https://github.com/CylTePlay/Portfolio_2027/blob/main/assets/fonts/REDACTION10-REGULAR.OTF); /* url of the font */
+  src: url(https://github.com/CylTePlay/Portfolio_2027/raw/refs/heads/main/assets/fonts/REDACTION10-REGULAR.OTF); /* url of the font */
 }
 
 
