@@ -93,21 +93,6 @@ body{
     margin: 0px;
     overflow: hidden;
 }
-
-/* .inner_projets{
-    height: 100vw;
-    vertical-align: middle;
-    display: flex;
-    flex-direction: column;
-    border: 1px;
-} */
-
-
-/* table{
-    height: 80vh;
-    border: 1px;
-} */
-
     
 section a{
     text-decoration: none;
@@ -121,7 +106,7 @@ section a:hover{
 
 
 h2{
-	font-family: "Redaction 70", Helvetica, sans-serif;
+	font-family: "Redaction 70", "Times New Roman", sans-serif;
     margin: 0;
     font-size: 34px;
 	text-align: center;
@@ -362,7 +347,7 @@ p{
     padding-right: 2vh;
     text-align: justify;
     color: #2089e5;
-	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-family: "Redaction 10", "Times New Roman", sans-serif;
 	font-weight: lighter;
 }
 
@@ -382,7 +367,7 @@ footer a{
     text-align: center;
     text-decoration: none;
     color: black;
-	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-family: "Redaction 10", "Times New Roman", sans-serif;
 	font-weight: lighter;
     animation: opacite 0.75s ease-in-out;
 }
@@ -396,7 +381,7 @@ footer p{
     text-align: center;
     text-decoration: none;
     color: black;
-	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-family: "Redaction 10", "Times New Roman", sans-serif;
 	font-weight: lighter;
     animation: opacite 0.75s ease-in-out;
 }

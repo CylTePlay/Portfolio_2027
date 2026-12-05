@@ -75,9 +75,10 @@ header nav a:hover{
   src: url(./assets/fonts/REDACTION10-REGULAR.OTF); /* url of the font */
 }
 
+
 h3{
 	color: #2089e5;
-	font-family: "Redaction 50", Helvetica, sans-serif;
+	font-family: "Redaction 50", "Times New Roman", sans-serif;
 	font-weight: lighter;
     text-align: left;
     padding-left: 5vh;
@@ -104,7 +105,7 @@ section a:hover{
 
 
 h2{
-	font-family: "Redaction 70", Helvetica, sans-serif;
+	font-family: "Redaction 70", "Times New Roman", sans-serif;
     margin: 0;
     font-size: 34px;
 	text-align: center;
@@ -268,7 +269,7 @@ button{
     place-self: center;
     color: white;
     font-size: 15px;
-	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-family: "Redaction 10", "Times New Roman", sans-serif;
 	font-weight: lighter;
     animation: couleur 0.4s;
 }
@@ -297,7 +298,7 @@ p{
     padding: 0 2vh;
     /* text-align-last: center; */
     color: #2089e5;
-	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-family: "Redaction 10", "Times New Roman", sans-serif;
 	font-weight: lighter;
 }
 
@@ -306,6 +307,6 @@ footer a{
     text-align: center;
     text-decoration: none;
     color: black;
-	font-family: "Redaction 10", Helvetica, sans-serif;
+	font-family: "Redaction 10", "Times New Roman", sans-serif;
 	font-weight: lighter;
 }
